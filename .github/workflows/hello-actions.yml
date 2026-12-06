@@ -17,7 +17,7 @@ jobs:
     runs-on: ubuntu-24.04
     steps:
       - name: Say hello
-        run: echo "Hello from GitHub Actions, Lifeline Health!"
+        run: echo "Hello from GitHub Actions, Lifeline Health! Shipped by Nana."
 
       - name: Show where we are running
         run: |
